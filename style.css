@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #4e4e4e, #1b1b1b); /* Darker gradient */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-container {
+    width: 90%;
+    height: 80%;
+    background-color: rgba(20, 20, 20, 0.9); /* Deep dark */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+    overflow: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 255, 255, 0.2); /* Neon cyan glow */
+}
+
+.user-chat-box, .ai-chat-box {
+    width: 60%;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.user-chat-box:hover, .ai-chat-box:hover {
+    transform: scale(1.03);
+}
+
+.user-chat-box {
+    left: 40%;
+}
+
+.ai-chat-box {
+    left: 0;
+}
+
+.user-chat-area, .ai-chat-area {
+    width: 90%;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); /* Soft neon glow */
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    transition: background-color 0.3s;
+}
+
+.user-chat-area {
+    background-color: #121212; /* Dark grey */
+    color: #0ef; /* Neon cyan */
+    border-radius: 20px 0 20px 20px;
+}
+
+.user-chat-area:hover {
+    background-color: #1a1a1a; /* Slightly lighter dark */
+}
+
+.ai-chat-area {
+    background-color: rgba(15, 15, 15, 0.9); /* Dark with transparency */
+    color: #fff; /* White text */
+    border-radius: 0 20px 20px 20px;
+}
+
+.ai-chat-area:hover {
+    background-color: rgba(25, 25, 25, 0.9);
+}
+
+.prompt-area {
+    width: 100%;
+    height: 20%;
+    background-color: rgba(20, 20, 20, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 255, 255, 0.2);
+}
+
+.prompt-area input {
+    width: 50%;
+    height: 60px;
+    background-color: #121212;
+    outline: none;
+    border: 2px solid #0ef;
+    border-radius: 30px;
+    padding: 20px;
+    color: #0ef;
+    font-size: 20px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+    transition: background-color 0.3s;
+}
+
+.prompt-area input:hover {
+    background-color: #1a1a1a;
+}
+
+.prompt-area button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #121212;
+    border: 2px solid #0ef;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.prompt-area button:hover {
+    background-color: #0ef;
+    color: #121212;
+}
